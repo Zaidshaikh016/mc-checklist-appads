@@ -1,2 +1,2 @@
 # mc-checklist-appads
-ads mc checklist
+google.com, pub-2757954587550102, DIRECT, f08c47fec0942fa0
